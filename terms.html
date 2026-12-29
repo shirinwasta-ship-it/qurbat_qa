@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Terms of Service — Qurbat Q&amp;A</title>
+  <style>
+    :root {
+      --bg: #FAFAFA;
+      --surface: #FFFFFF;
+      --red: #C62828;
+      --red-dark: #9E1B1B;
+      --red-soft: #FDECEC;
+      --text: #111111;
+      --muted: #4A4A4A;
+      --border: #E5E7EB;
+      --border-strong: #D1D5DB;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .topbar {
+      background: var(--surface);
+      border-bottom: 2px solid var(--red);
+    }
+    .topbar-inner {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      font-size: 1.05rem;
+    }
+    .brand-dot {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--red);
+      color: #FFFFFF;
+      font-size: 0.95rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.94rem;
+    }
+    .nav-links a {
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 600;
+      padding-bottom: 2px;
+      border-bottom: 2px solid transparent;
+    }
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--red);
+      border-bottom-color: var(--red);
+    }
+    .wrap {
+      max-width: 880px;
+      margin: 32px auto 64px;
+      padding: 0 20px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-top: 4px solid var(--red);
+      border-radius: 14px;
+      padding: 32px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--red-soft);
+      color: var(--red-dark);
+      border: 1px solid #F5C2C2;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      color: var(--text);
+      font-size: 2rem;
+      line-height: 1.2;
+    }
+    .meta {
+      margin: 0 0 24px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    h2 {
+      color: var(--red-dark);
+      font-size: 1.22rem;
+      margin: 30px 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    p { margin: 0 0 12px; }
+    ul { margin: 0 0 14px; padding-left: 22px; }
+    li { margin-bottom: 8px; }
+    code {
+      background: #F3F4F6;
+      border: 1px solid var(--border);
+      padding: 1px 6px;
+      border-radius: 5px;
+      font-size: 0.88em;
+      word-break: break-word;
+    }
+    a { color: var(--red); }
+    a:hover { color: var(--red-dark); }
+    .callout {
+      background: var(--red-soft);
+      border-left: 4px solid var(--red);
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin: 18px 0;
+    }
+    .callout p:last-child { margin-bottom: 0; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 14px;
+      margin: 22px 0;
+    }
+    .tile {
+      display: block;
+      text-decoration: none;
+      color: var(--text);
+      background: var(--bg);
+      border: 1.5px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 20px;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+    .tile:hover {
+      border-color: var(--red);
+      transform: translateY(-1px);
+    }
+    .tile strong {
+      display: block;
+      color: var(--red-dark);
+      font-size: 1.08rem;
+      margin-bottom: 6px;
+    }
+    .tile span {
+      display: block;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 20px;
+    }
+    .pill {
+      font-size: 0.82rem;
+      color: var(--muted);
+      background: var(--bg);
+      border: 1px solid var(--border-strong);
+      border-radius: 999px;
+      padding: 4px 12px;
+    }
+    footer {
+      max-width: 880px;
+      margin: 0 auto 40px;
+      padding: 0 20px;
+      color: var(--muted);
+      font-size: 0.86rem;
+      text-align: center;
+    }
+    @media (max-width: 600px) {
+      .card { padding: 22px 18px; }
+      h1 { font-size: 1.65rem; }
+    }
+    @media print {
+      body { background: #FFFFFF; }
+      .topbar, footer { display: none; }
+      .wrap { margin: 0; max-width: 100%; }
+      .card { border: none; padding: 0; }
+    }
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./index.html"><span class="brand-dot">Q</span>QURBAT Q &amp; A</a>
+      <nav class="nav-links" aria-label="Legal navigation">
+        <a href="./index.html">Legal Home</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a class="active" href="./terms.html">Terms of Service</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <article class="card">
+      <span class="badge">Terms of Service</span>
+      <h1>Terms of Service</h1>
+      <p class="meta">App: Qurbat Q&amp;A &bull; Last Updated: December 29, 2026 &bull; Contact: <a href="mailto:tawkkal@gmail.com">tawkkal@gmail.com</a></p>
+
+      <p>By downloading, installing, accessing, or using <strong>Qurbat Q&amp;A</strong> (&ldquo;the app&rdquo;), you agree to be bound by these Terms of Service and our <a href="./privacy.html">Privacy Policy</a>. If you do not agree, please discontinue use of the app.</p>
+
+      <h2>1. Purpose &amp; Study Modes</h2>
+      <p>Qurbat Q&amp;A provides educational tools for Quran reading, word-by-word transliteration and meanings, Arabic grammar study, and Q&amp;A practice in English, Hindi, and Bangla. Users may select between study journeys such as <em>Read Only (Mushaf Only)</em> and <em>Full Guided Journey (Mushaf &rarr; Tafsir &rarr; Q&amp;A)</em>, and maintain separate profiles on supported devices.</p>
+
+      <h2>2. Accounts &amp; Multi-Profile Usage</h2>
+      <p>You may use certain offline features in Guest mode or sign in for cross-device sync and entitlement management. You are responsible for maintaining the security of your device, sign-in credentials, and Google Account. If you use Guest mode without creating backups, clearing app data or uninstalling the app may permanently remove local progress.</p>
+
+      <h2>3. Supporter Subscriptions &amp; Billing</h2>
+      <ul>
+        <li><strong>Google Play Billing:</strong> Paid digital subscriptions (such as the Supporter plan, starting from ₹10/month where offered in India) are processed exclusively through Google Play Billing and are subject to Google Play&rsquo;s payment, tax, auto-renewal, cancellation, and refund policies.</li>
+        <li><strong>Pricing &amp; Taxes:</strong> Displayed subscription prices include applicable taxes as required by Google Play for your region. Prices may change prospectively with advance notice as required by platform rules.</li>
+        <li><strong>Cancellation:</strong> You may cancel or manage auto-renewal at any time via <em>Google Play Store &rarr; Payments &amp; subscriptions &rarr; Subscriptions</em>. Deleting the app does not automatically cancel an active Play subscription.</li>
+      </ul>
+
+      <h2>4. 7-Day Coupon Access &amp; Expiry</h2>
+      <ul>
+        <li><strong>Promotional &amp; Community Coupons:</strong> Coupon codes provide temporary full access for the stated duration (such as 7 days) and are validated server-side. Coupons have no cash value, are non-transferable where marked single-use, and may expire or be limited per campaign or account.</li>
+        <li><strong>Transition to Free Tier:</strong> When a coupon expires without an active Supporter subscription, your account shifts back to the Free tier. Your saved study progress, bookmarks, completed badges, and backups are <strong>not</strong> deleted; only paid-tier features become locked until reactivated.</li>
+        <li><strong>WhatsApp Coupon &amp; Support Links:</strong> External WhatsApp links provided inside the app are strictly for free community/promotional coupon requests, feedback, and user support — not for collecting paid digital subscription fees outside Google Play Billing.</li>
+      </ul>
+
+      <h2>5. Sacred Content &amp; Quran Foundation Attribution</h2>
+      <div class="callout">
+        <p><strong>Quran data provided by Quran Foundation.</strong> Recitation audio streams and associated metadata remain credited to Quran Foundation and the respective reciters.</p>
+      </div>
+      <ul>
+        <li>Verbatim Quranic text, named translations, and tafsir retrieved from Quran Foundation APIs remain unaltered and are presented strictly inside the app&rsquo;s end-user learning experience.</li>
+        <li>You may not scrape, extract, resell, sublicense, or redistribute raw Quran Foundation API datasets, text dumps, or streaming audio outside permitted app functionality.</li>
+        <li>Original commentary, modern life-application notes, and everyday examples authored for Qurbat Q&amp;A are separate from verbatim Quranic scripture and named tafsir sources.</li>
+      </ul>
+
+      <h2>6. Intellectual Property</h2>
+      <p>Except for third-party content and Quran Foundation resources licensed under their respective terms, all original Q&amp;A banks, Arabic grammar drills, learning UI layouts, custom word-meaning cards, graphics, code, and branding (including the <strong>Qurbat Q&amp;A</strong> name and logo) belong to Qurbat Q&amp;A and may not be copied or redistributed commercially without prior permission.</p>
+
+      <h2>7. Backups, Restores &amp; Data Loss</h2>
+      <p>Qurbat Q&amp;A offers optional local and Google Drive backup tools (including scheduled daily, weekly, or monthly backups and automatic pre-restore safety snapshots). While these safeguards help protect against accidental erasure, backup delivery depends on your device settings, storage space, internet connection, and Google Account permissions. You remain responsible for verifying critical backups and keeping your account accessible.</p>
+
+      <h2>8. Acceptable Use</h2>
+      <p>You agree not to:</p>
+      <ul>
+        <li>Exploit, brute-force, share fraudulently, or bypass coupon redemption limits or paid entitlement checks.</li>
+        <li>Reverse engineer, tamper with, scrape, or place excessive automated load on the app&rsquo;s backend or third-party APIs.</li>
+        <li>Use the app in any manner that violates applicable laws or infringes the rights of others.</li>
+      </ul>
+
+      <h2>9. Educational Disclaimer</h2>
+      <p>Qurbat Q&amp;A is an educational study companion intended to aid Quranic comprehension, vocabulary retention, and self-paced learning. Original notes, Q&amp;A items, and daily-life examples do not constitute formal religious rulings (<em>fatwa</em>) or legal/professional advice; please consult qualified scholars for rulings on specific personal matters.</p>
+
+      <h2>10. Availability &amp; Limitation of Liability</h2>
+      <p>The app and its online services are provided on an &ldquo;as is&rdquo; and &ldquo;as available&rdquo; basis without warranties of uninterrupted availability, error-free content, or continuous compatibility with third-party APIs (including Quran Foundation, Firebase, or Google Drive). To the maximum extent permitted by applicable law, Qurbat Q&amp;A shall not be liable for indirect, incidental, special, or consequential damages arising from your use of or inability to use the app.</p>
+
+      <h2>11. Changes, Termination &amp; Governing Law</h2>
+      <p>We may update, suspend, or discontinue specific features, or suspend access for accounts that violate these Terms or abuse coupons. Continued use of the app after updated Terms are posted indicates acceptance of the revised Terms. These Terms are interpreted in accordance with applicable laws of India, subject to mandatory consumer protections available in your jurisdiction.</p>
+
+      <div class="callout">
+        <p><strong>Questions About These Terms?</strong> Contact <a href="mailto:tawkkal@gmail.com">tawkkal@gmail.com</a><br />
+        Repository: <a href="https://github.com/shirinwasta-ship-it/qurbat_qa">github.com/shirinwasta-ship-it/qurbat_qa</a></p>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    &copy; 2026 Qurbat Q&amp;A &bull; <a href="./index.html">Legal Home</a> &bull; <a href="./privacy.html">Privacy Policy</a>
+  </footer>
+</body>
+</html>

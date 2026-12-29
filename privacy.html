@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Qurbat Q&amp;A</title>
+  <style>
+    :root {
+      --bg: #FAFAFA;
+      --surface: #FFFFFF;
+      --red: #C62828;
+      --red-dark: #9E1B1B;
+      --red-soft: #FDECEC;
+      --text: #111111;
+      --muted: #4A4A4A;
+      --border: #E5E7EB;
+      --border-strong: #D1D5DB;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .topbar {
+      background: var(--surface);
+      border-bottom: 2px solid var(--red);
+    }
+    .topbar-inner {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      font-size: 1.05rem;
+    }
+    .brand-dot {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--red);
+      color: #FFFFFF;
+      font-size: 0.95rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.94rem;
+    }
+    .nav-links a {
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 600;
+      padding-bottom: 2px;
+      border-bottom: 2px solid transparent;
+    }
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--red);
+      border-bottom-color: var(--red);
+    }
+    .wrap {
+      max-width: 880px;
+      margin: 32px auto 64px;
+      padding: 0 20px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-top: 4px solid var(--red);
+      border-radius: 14px;
+      padding: 32px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--red-soft);
+      color: var(--red-dark);
+      border: 1px solid #F5C2C2;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      color: var(--text);
+      font-size: 2rem;
+      line-height: 1.2;
+    }
+    .meta {
+      margin: 0 0 24px;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    h2 {
+      color: var(--red-dark);
+      font-size: 1.22rem;
+      margin: 30px 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    p { margin: 0 0 12px; }
+    ul { margin: 0 0 14px; padding-left: 22px; }
+    li { margin-bottom: 8px; }
+    code {
+      background: #F3F4F6;
+      border: 1px solid var(--border);
+      padding: 1px 6px;
+      border-radius: 5px;
+      font-size: 0.88em;
+      word-break: break-word;
+    }
+    a { color: var(--red); }
+    a:hover { color: var(--red-dark); }
+    .callout {
+      background: var(--red-soft);
+      border-left: 4px solid var(--red);
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin: 18px 0;
+    }
+    .callout p:last-child { margin-bottom: 0; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 14px;
+      margin: 22px 0;
+    }
+    .tile {
+      display: block;
+      text-decoration: none;
+      color: var(--text);
+      background: var(--bg);
+      border: 1.5px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 20px;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+    .tile:hover {
+      border-color: var(--red);
+      transform: translateY(-1px);
+    }
+    .tile strong {
+      display: block;
+      color: var(--red-dark);
+      font-size: 1.08rem;
+      margin-bottom: 6px;
+    }
+    .tile span {
+      display: block;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 20px;
+    }
+    .pill {
+      font-size: 0.82rem;
+      color: var(--muted);
+      background: var(--bg);
+      border: 1px solid var(--border-strong);
+      border-radius: 999px;
+      padding: 4px 12px;
+    }
+    footer {
+      max-width: 880px;
+      margin: 0 auto 40px;
+      padding: 0 20px;
+      color: var(--muted);
+      font-size: 0.86rem;
+      text-align: center;
+    }
+    @media (max-width: 600px) {
+      .card { padding: 22px 18px; }
+      h1 { font-size: 1.65rem; }
+    }
+    @media print {
+      body { background: #FFFFFF; }
+      .topbar, footer { display: none; }
+      .wrap { margin: 0; max-width: 100%; }
+      .card { border: none; padding: 0; }
+    }
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="./index.html"><span class="brand-dot">Q</span>QURBAT Q &amp; A</a>
+      <nav class="nav-links" aria-label="Legal navigation">
+        <a href="./index.html">Legal Home</a>
+        <a class="active" href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Service</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <article class="card">
+      <span class="badge">Privacy Policy</span>
+      <h1>Privacy Policy</h1>
+      <p class="meta">App: Qurbat Q&amp;A &bull; Last Updated: December 29, 2026 &bull; Contact: <a href="mailto:tawkkal@gmail.com">tawkkal@gmail.com</a></p>
+
+      <p>This Privacy Policy explains how <strong>Qurbat Q&amp;A</strong> (&ldquo;the app&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) collects, stores, uses, and protects information when you use our mobile application and related services.</p>
+
+      <h2>1. Overview &amp; Offline-First Design</h2>
+      <p>Qurbat Q&amp;A is built as an offline-first learning app for Quran reading, Arabic grammar, vocabulary matching, and Q&amp;A practice in English, Hindi, and Bangla. Most study content and progress data remain stored locally on your device in SQLite databases, isolated by profile ID (including offline guest profiles).</p>
+
+      <h2>2. Information We Process</h2>
+      <ul>
+        <li><strong>Account &amp; Profile Information:</strong> If you choose to sign in using Email/Password or Google Sign-In, we process basic account identifiers (such as user ID, email address, and optional profile name) to authenticate your session and sync progress across devices. You may also use Guest mode locally without signing in.</li>
+        <li><strong>Study Progress &amp; Preferences:</strong> Selected courses, unit filters, study journey choice (<em>Mushaf Only</em> or <em>Mushaf &rarr; Tafsir &rarr; Q&amp;A</em>), language selection, bookmarks, active/completed badges, streaks, Q&amp;A responses, and Match-the-Following progress are stored locally per profile ID and, when signed in, optionally synced to Cloud Firestore.</li>
+        <li><strong>Subscription &amp; Coupon Metadata:</strong> We maintain server-verified entitlement records showing whether an account is on the <em>Free</em> tier, a <em>7-Day Coupon Trial</em>, or a <em>Supporter</em> subscription, along with coupon redemption timestamps, expiry dates, and a non-sensitive abuse-prevention device reference. We do <strong>not</strong> collect or store credit/debit card numbers, bank account numbers, or UPI PINs.</li>
+        <li><strong>Rolling API Cache Metadata:</strong> For smooth page turns, the app temporarily caches Quran Foundation API responses (such as Mushaf word-by-word metadata and tafsir text) in a separate local cache table (<code>qf_api_cache</code>) with timestamps so entries are refreshed or purged on a rolling 7-day cycle when internet connectivity is available.</li>
+      </ul>
+
+      <h2>3. How We Use Information</h2>
+      <ul>
+        <li>Provide offline reading, word-meaning sheets, quizzes, and personalized study queues isolated per user profile.</li>
+        <li>Synchronize learning progress across signed-in devices when cloud sync is enabled.</li>
+        <li>Validate Google Play subscriptions, verify promotional coupon redemptions, and prevent duplicate coupon abuse.</li>
+        <li>Create and restore user-requested backups and safety snapshots.</li>
+        <li>Respond to support emails, coupon inquiries, and data-rights requests.</li>
+      </ul>
+      <p>We do not sell your personal information to third parties or data brokers.</p>
+
+      <h2>4. User-Controlled Google Drive Backups</h2>
+      <p>If you choose to connect Google Drive for backup, export, or restore, the app requests only the restricted <code>https://www.googleapis.com/auth/drive.file</code> scope. This lets Qurbat Q&amp;A read and write only backup files it creates inside a visible <code>QurbatQA_Backups/</code> folder in your own Google Drive — it cannot read your unrelated Drive files.</p>
+      <ul>
+        <li><strong>What backups contain:</strong> Only the active profile&rsquo;s progress, customisation preferences, journey choice, bookmarks, Q&amp;A history, and integrity metadata (checksum and schema version). Third-party Quran Foundation API caches are excluded from Drive backups.</li>
+        <li><strong>Schedules &amp; safety snapshots:</strong> Depending on your selected schedule (daily, weekly, or monthly), automatic backups and mandatory pre-restore safety snapshots are stored to help prevent accidental data loss.</li>
+      </ul>
+
+      <h2>5. Third-Party Services &amp; External Links</h2>
+      <ul>
+        <li><strong>Firebase (Google LLC):</strong> Used for Authentication, Cloud Firestore progress/entitlement sync, Cloud Functions (server-side coupon and receipt validation), and optional Cloud Storage hosting for paid-tier media assets.</li>
+        <li><strong>Google Play Billing (Google LLC):</strong> Processes paid Supporter subscriptions, renewals, taxes, cancellations, and refunds under Google Play&rsquo;s terms and privacy policy.</li>
+        <li><strong>Google Drive API (Google LLC):</strong> Used strictly when you opt into Drive-based backup, export, or restore.</li>
+        <li><strong>Quran Foundation APIs:</strong> Provides Quranic text, word-by-word translations/transliterations, tafsir, and streaming recitation audio references subject to Quran Foundation&rsquo;s developer terms and attribution rules.</li>
+        <li><strong>WhatsApp (Meta Platforms):</strong> Tapping &ldquo;Get Coupon on WhatsApp&rdquo; or support links opens WhatsApp externally with a pre-filled message containing only a polite request and a short non-sensitive reference ID (never passwords or email addresses). Messages sent in WhatsApp are governed by WhatsApp&rsquo;s own privacy policy.</li>
+      </ul>
+
+      <h2>6. Data Security &amp; Retention</h2>
+      <p>We use HTTPS/TLS encryption for network communication, platform-isolated app storage on Android, and server-side security rules to protect cloud-synced user data and entitlement flags. Local SQLite progress stays on your device until you delete the profile, clear app storage, or uninstall the app. Temporary Quran Foundation API cache records expire and are refreshed within 7 days when online.</p>
+      <p>While we apply reasonable technical safeguards, no electronic storage or transmission method is completely immune from unauthorized access.</p>
+
+      <h2 id="account-deletion">7. Account &amp; Data Deletion</h2>
+      <p>You control your data and may delete it at any time:</p>
+      <ul>
+        <li><strong>Local device data:</strong> Delete individual profiles inside the app (where available), clear app storage in Android Settings, or uninstall Qurbat Q&amp;A.</li>
+        <li><strong>Google Drive backups:</strong> Open your Google Drive, locate the <code>QurbatQA_Backups/</code> folder, and delete any backup archives you no longer wish to keep.</li>
+        <li><strong>Account &amp; cloud-synced data deletion:</strong> Email <a href="mailto:tawkkal@gmail.com?subject=Qurbat%20Q%26A%20Data%20Deletion%20Request">tawkkal@gmail.com</a> with the subject line <em>&ldquo;Qurbat Q&amp;A Data Deletion Request&rdquo;</em> and include your signed-in email address or profile reference ID. We typically process verified deletion requests within 30 days, removing your Firebase Auth record and synced Firestore progress except where limited billing, tax, or fraud-prevention records must be retained by law.</li>
+      </ul>
+
+      <h2>8. Children&rsquo;s Privacy</h2>
+      <p>Qurbat Q&amp;A is a general-audience educational app and is not knowingly directed to children under 13 without parental or guardian involvement. If you believe a child has submitted personal account information without appropriate consent, please contact <a href="mailto:tawkkal@gmail.com">tawkkal@gmail.com</a> so we can review and delete it.</p>
+
+      <h2>9. Your Privacy Rights</h2>
+      <p>Depending on applicable law (including India&rsquo;s Digital Personal Data Protection Act, 2023, where applicable), you may request access to, correction of, export of, or erasure of personal data associated with your account, or withdraw consent for optional cloud features such as Drive backup. Contact our support and grievance email below to exercise these rights.</p>
+
+      <h2>10. Changes to This Policy</h2>
+      <p>We may update this Privacy Policy as features evolve. Material updates will be reflected by updating the &ldquo;Last Updated&rdquo; date at the top of this page and, where appropriate, within the app.</p>
+
+      <div class="callout">
+        <p><strong>Contact &amp; Grievance Support:</strong> <a href="mailto:tawkkal@gmail.com">tawkkal@gmail.com</a><br />
+        Repository: <a href="https://github.com/shirinwasta-ship-it/qurbat_qa">github.com/shirinwasta-ship-it/qurbat_qa</a></p>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    &copy; 2026 Qurbat Q&amp;A &bull; <a href="./index.html">Legal Home</a> &bull; <a href="./terms.html">Terms of Service</a>
+  </footer>
+</body>
+</html>
